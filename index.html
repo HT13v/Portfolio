@@ -2,7 +2,7 @@
 <html lang="en" data-nav="flow">
 <head>
 <meta charset="utf-8">
-<title>Your Name | App, Web &amp; Data Developer</title>
+<title>Humaira Tarafder | App, Web &amp; Data Developer</title>
 <meta name="claude:search" content="A glassmorphism personal portfolio for an app developer, web developer, data analyst and AI chatbot builder. Floating glass navigation with animated color border, a transparent photo that fades from the top-right corner, bento project grid linked to GitHub, timeline, advanced contact section, a cute robot contact button and optional firefly sparkle effect. Owner-only live customizer.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,6 +77,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:20px 20px calc
 #bot .tip{animation:glow 1.6s ease-in-out infinite}@keyframes glow{50%{opacity:.35}}
 #bot .arm{transform-box:fill-box;transform-origin:left center}#bot:hover .arm,#bot:focus-visible .arm{animation:wave .5s ease-in-out infinite alternate}@keyframes wave{from{transform:rotate(-8deg)}to{transform:rotate(-48deg)}}
 #bot .hi{position:absolute;right:62px;top:10px;padding:5px 12px;border-radius:99px;font:600 13px var(--fb);white-space:nowrap;opacity:0;transform:translateX(6px);transition:.2s;pointer-events:none}#bot:hover .hi,#bot:focus-visible .hi{opacity:1;transform:none}
+#fab[hidden]{display:none}
 .pop{position:fixed;right:16px;bottom:calc(150px + env(safe-area-inset-bottom,0px));width:min(310px,calc(100vw - 32px));max-height:calc(100vh - 190px);overflow:auto;border-radius:22px;padding:18px;z-index:12;display:none;font-size:14px}.pop.open{display:block}
 .pop p{margin:0 0 12px;color:var(--mute)}.pop .chips a{background:var(--glass2);padding:7px 14px;border-radius:99px;font-size:14px}
 #panel label{display:block;margin:12px 0 4px;color:var(--mute);font-size:12px}#panel select{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--edge);border-radius:8px;padding:8px;font:inherit}
@@ -116,7 +117,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 <rect x="10" y="14" width="44" height="34" rx="14" fill="url(#rg)"/><rect x="16" y="20" width="32" height="22" rx="10" fill="#10122a"/>
 <ellipse class="eye" cx="25.5" cy="30" rx="3.3" ry="4.2" fill="#8ff"/><ellipse class="eye" cx="38.5" cy="30" rx="3.3" ry="4.2" fill="#8ff"/><path d="M28 36.5q4 3 8 0" stroke="#8ff" fill="none" stroke-width="1.8" stroke-linecap="round"/>
 <rect x="19" y="50" width="26" height="16" rx="8" fill="url(#rg)"/><circle cx="32" cy="58" r="3" fill="#10122a"/><rect x="6" y="53" width="11" height="5" rx="2.5" fill="url(#rg)"/><rect class="arm" x="47" y="53" width="11" height="5" rx="2.5" fill="url(#rg)"/></svg></button>
-<button class="btn fill sm" id="fab" aria-expanded="false" aria-controls="panel">Customize</button></div>
+<button class="btn fill sm" id="fab" aria-expanded="false" aria-controls="panel" hidden>Customize</button></div>
 <div class="pop glass" id="rp" role="dialog" aria-label="Quick contact"></div>
 <div class="pop glass" id="panel" role="dialog" aria-label="Customize your portfolio">
 <label>Quick themes</label><div class="presets" id="presets"></div>
@@ -133,9 +134,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 <script>
 /* ============ EDIT THIS BLOCK: your content, links and default look ============ */
 const CONFIG={
- customizer:true, /* true = show Customize button; false = remove it completely */
+ customizer:"owner", /* "owner" = hidden from visitors, you open it with #owner at the end of your link; true = always visible; false = removed completely */
  pwHash:"929c1a7e1cff45d016f8f94be6470aee07fd51d08c5bcf91068fb5532b87b012",
- name:"Humaira Tarafder", initials:"Ht", photo:"", /* photo: "me.png" (transparent PNG recommended) */
+ name:"Humaira Tarafder", initials:"Ht", photo:"photo.png", /* put your transparent PNG in the same folder, named photo.png */
  location:"Chittagong, Bangladesh · Open to work",
  headline:"Let's focus on the 5th world revolution, build apps, data tools and AI chatbots that <em>people actually use.</em>",
  intro:"App developer, web developer and data analyst. I write Python applications, train chatbots, and Focused on AI Engineering.",
@@ -152,8 +153,8 @@ const CONFIG={
  skills:{"App development":["Android / iOS apps","Flutter","REST APIs"],"Web development":["HTML, CSS, JavaScript","Responsive design","Node.js, React.js"],"Data analysis":["Python (Pandas, NumPy)","SQL","Charts and dashboards"],"AI & Python":["Chatbot building","LLM APIs and prompting","Automation scripts"]},
  experience:[["2025 December – 2026 May","App & Web developer","Contradox"],["2025","Trainee","EDGE Gov. Training session"], ["2022 – 2026","As a Volunteer","Youth's voice"], ["2021 September – 2022 February","Assistant merchandiser (For experience)","APT International buying House"], ["2023","Basic Robotics Training","RobotryBD"], ["2023 – 2024","AI Master Classes & Project Building","PanTechAI"], ["2023","Microsoft 365 Copilot Training","Microsoft"], ["2023","Assistant R&D Secretary","IIUC Computer Club"], ["2023 & 2025","Executive Member in WIE","IEEE Organization"]],
  education:[["2022 – 2025","B.Sc. in Computer Science & Engineering","International Islamic University Chittagong"],["2019 – 2020","HSC","Hazera-Tazu Degree College"],["2018","SSC","Agrabad Balika Biddyalay"]],
- links:[["Email","ht20021307@gmail.com","mailto:ht20021307@gmail.com",1],["GitHub","github.com/HT13v","https://github.com/HT13v"],["LinkedIn","Humaira Tarafder","https://www.linkedin.com/in/humaira-tarafder-71a5a823a?utm_source=share_via&utm_content=profile&utm_medium=member_android"],["Résumé","Download PDF","#"]],
- resume:"#",
+ links:[["Email","ht20021307@gmail.com","mailto:ht20021307@gmail.com",1],["GitHub","github.com/HT13v","https://github.com/HT13v"],["LinkedIn","/in/your-name","https://linkedin.com/in/your-name"],["Résumé","Download PDF","resume.pdf"]],
+ resume:"resume.pdf",
  theme:{bg:"#0b0a1a",text:"#eceeff",accent:"#8b6bff",accent2:"#2ee6c5",fd:"Fraunces",fb:"Manrope",fade:78,blur:18,nav:"flow",fx:"fireflies"}
 };
 /* ================================================================================ */
@@ -232,6 +233,9 @@ $("cpm").onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(msg());
 /* owner-only customizer */
 let unlocked=false;try{unlocked=sessionStorage.getItem("pf-ok")==="1"}catch(e){}
 if(!C.customizer){$("fab").remove();$("panel").remove();$("gate").remove()}else{
+ let own=C.customizer===true;try{own=own||localStorage.getItem("pf-owner")==="1"}catch(e){}
+ const chk=()=>{if(location.hash==="#lock"){try{localStorage.removeItem("pf-owner")}catch(e){}own=C.customizer===true;$("panel").classList.remove("open")}if(location.hash==="#owner")own=true;$("fab").hidden=!own};
+ chk();addEventListener("hashchange",chk);
  $("fD").innerHTML=FD.map(x=>`<option>${x}</option>`).join("");$("fB").innerHTML=FB.map(x=>`<option>${x}</option>`).join("");$("fD").value=T.fd;$("fB").value=T.fb;
  $("presets").innerHTML=PRE.map((p,i)=>`<button type="button" aria-label="Theme ${i+1}" data-i="${i}" style="background:linear-gradient(135deg,${p[0]} 40%,${p[2]} 40% 70%,${p[3]} 70%)"></button>`).join("");
  $("presets").onclick=e=>{const i=e.target.dataset.i;if(i!=null){[T.bg,T.text,T.accent,T.accent2]=PRE[i];apply()}};
@@ -245,7 +249,7 @@ if(!C.customizer){$("fab").remove();$("panel").remove();$("gate").remove()}else{
  $("gc").onclick=cg;$("gate").onclick=e=>{if(e.target.id==="gate")cg()};
  document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("gate").classList.contains("open"))cg();closeAll()}});
  $("gf").onsubmit=async e=>{e.preventDefault();let h="";try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode($("gp").value));h=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(x){$("ge").textContent="Password check is not available in this browser.";return}
-  if(h===C.pwHash){unlocked=true;try{sessionStorage.setItem("pf-ok","1")}catch(x){}$("gate").classList.remove("open");tp()}else{$("ge").textContent="Wrong password. Try again.";$("gp").select()}};
+  if(h===C.pwHash){unlocked=true;try{sessionStorage.setItem("pf-ok","1");localStorage.setItem("pf-owner","1")}catch(x){}$("gate").classList.remove("open");tp()}else{$("ge").textContent="Wrong password. Try again.";$("gp").select()}};
 }
 </script>
 </body>
